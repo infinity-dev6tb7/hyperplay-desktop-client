@@ -1,7 +1,7 @@
 import React, { useContext, useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { ipcRenderer } from 'src/helpers'
-import ContextProvider from 'src/state/ContextProvider'
+import { ipcRenderer } from 'frontend/helpers'
+import ContextProvider from 'frontend/state/ContextProvider'
 
 type Release = {
   html_url: string
