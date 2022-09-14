@@ -3,10 +3,6 @@
   height: 200px;
 }
 
-.rejectedTextContainer {
-  margin: 22px;
-}
-
 .rejectedCancelButton {
   box-sizing: border-box;
 
@@ -24,6 +20,7 @@
 
   border: 1px solid #6900ff;
   border-radius: 7.59624px;
+  color: #6900ff;
 
   /* Inside auto layout */
 
@@ -31,6 +28,7 @@
   order: 0;
   flex-grow: 1;
   cursor: pointer;
+  background: none;
 }
 
 .rejectedRetryButton {
@@ -50,6 +48,7 @@
 
   background: #6900ff;
   border-radius: 7.59624px;
+  color: white;
 
   /* Inside auto layout */
 
@@ -77,4 +76,9 @@
   flex: none;
   order: 2;
   flex-grow: 0;
+}
+
+.rejectedSubtext {
+  margin-top: 20px;
+  margin-bottom: 30px;
 }
